@@ -1,0 +1,1 @@
+(function(){var s=document.getElementById('lang');if(!s)return;s.addEventListener('change',function(e){var m=location.pathname.match(/^\/(en|fr|it|zh)(\/.*)?$/),rest=m?(m[2]||'/'):location.pathname,l=e.target.value;location.href=(l==='ar'?'':'/'+l)+rest+location.hash;});})();

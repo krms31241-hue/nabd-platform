@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>لوحة نبض</title>
+<style>
+:root{--bg:#0b0f1a;--s:#121829;--t:#eef2ff;--m:#a9b3cc;--l:#27304a;--a:#ff7ab0}
+*{box-sizing:border-box}body{margin:0;padding:24px;background:var(--bg);color:var(--t);font:16px/1.8 "IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif}
+main{max-width:860px;margin:0 auto}h1{margin:0 0 16px;font-size:1.6rem}
+.box{background:var(--s);border:1.5px solid var(--l);border-radius:18px;padding:20px;margin-bottom:16px}
+input{font:inherit;padding:10px 16px;border-radius:99px;border:1.5px solid var(--l);background:var(--bg);color:var(--t);width:min(320px,100%)}
+button{font:inherit;cursor:pointer;border:0;border-radius:99px;padding:10px 22px;background:linear-gradient(100deg,#7a55d9,#c63a86);color:#fff;margin:4px 0}
+button.g{background:none;border:1.5px solid var(--l);color:var(--t)}
+.stats{display:flex;gap:12px;flex-wrap:wrap}.st{flex:1 1 140px}.st b{display:block;font-size:1.8rem}.st span{color:var(--m);font-size:.9rem}
+table{width:100%;border-collapse:collapse}td,th{text-align:start;padding:8px 6px;border-top:1px solid var(--l);font-size:.95rem}
+td.e{direction:ltr;text-align:right;word-break:break-all}#msg{color:var(--a);min-height:1.8em}
+.srow{display:grid;grid-template-columns:260px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--l)}
+@media (max-width:640px){.srow{grid-template-columns:1fr}}
+.srow input[type=url]{width:100%;direction:ltr;border-radius:12px}
+.srow label{display:flex;gap:8px;align-items:center}
+.bd{font-size:.85rem;padding:2px 12px;border-radius:99px;border:1px solid var(--l);white-space:nowrap}
+.bd.on{color:#6ee7a8;border-color:#2f7a55}.bd.warn{color:#ffd37a;border-color:#8a6a1f}
+select{font:inherit;padding:8px 14px;border-radius:99px;border:1.5px solid var(--l);background:var(--bg);color:var(--t)}
+.box h2{margin:0 0 8px;font-size:1.2rem}td.n{font-size:.85rem;color:var(--m);direction:ltr;text-align:right;word-break:break-all}
+</style></head><body><main>
+<h1>لوحة نبض</h1>
+<div class="box" id="login"><p style="margin-top:0;color:var(--m)">أدخل مفتاح الإدارة (ADMIN_KEY).</p>
+<input id="key" type="password" autocomplete="current-password" aria-label="مفتاح الإدارة"> <button id="go" type="button">دخول</button></div>
+<p id="msg" role="status"></p>
+<div id="app" hidden>
+<div class="box stats"><div class="st"><b id="n1">0</b><span>إجمالي المهتمين</span></div><div class="st"><b id="n2">0</b><span>اليوم</span></div><div class="st"><b id="n3">0</b><span>آخر 7 أيام</span></div></div>
+<div class="box"><button id="csv" type="button">تصدير CSV</button> <button class="g" id="copy" type="button">نسخ البريد النشط</button> <button class="g" id="out" type="button">خروج</button>
+<div style="overflow-x:auto"><table><thead><tr><th>البريد</th><th>التاريخ</th><th>اللغة</th><th>الحالة</th><th></th></tr></thead><tbody id="rows"></tbody></table></div></div>
+<div class="box" id="stBox"><h2>إدارة المتاجر والتوزيع</h2>
+<p style="margin:0 0 8px;color:var(--m);font-size:.9rem">يرى الزوار المتاجر المفعّلة التي لها رابط فقط.</p>
+<p id="stWarn" style="color:var(--a);margin:0 0 8px" role="status"></p>
+<div id="stList"></div>
+<button id="stSave" type="button">حفظ الإعدادات</button> <button class="g" id="stReset" type="button">إعادة ضبط الافتراضي</button> <span id="stMsg" style="color:var(--a)" role="status"></span></div>
+<div class="box" id="auBox"><h2>سجل التغييرات (Audit Log)</h2>
+<select id="auStore" aria-label="المتجر"><option value="">كل المتاجر</option></select> <select id="auAct" aria-label="الإجراء"><option value="">كل الإجراءات</option><option value="enabled">enabled</option><option value="disabled">disabled</option><option value="url_updated">url_updated</option><option value="reset_defaults">reset_defaults</option></select> <button class="g" id="auExport" type="button">تصدير السجل JSON</button>
+<div style="overflow-x:auto"><table><thead><tr><th>الوقت</th><th>المتجر</th><th>الإجراء</th><th>من</th><th>إلى</th><th>المنفّذ</th></tr></thead><tbody id="auRows"></tbody></table></div>
+<p id="auEmpty" style="color:var(--m);margin:6px 0 0"></p></div>
+<p style="color:var(--m);font-size:.9rem">إحصائيات الزوار: من لوحة Vercel ← Analytics.</p>
+</div></main>
+<script src="/assets/admin.js" defer></script>
+<script src="/assets/admin-stores.js" defer></script></body></html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Règles de la communauté — Nabd</title>
+<link rel="canonical" href="https://YOUR-DOMAIN.com/fr/guidelines">
+<link rel="alternate" hreflang="ar" href="https://YOUR-DOMAIN.com/guidelines">
+<link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.com/en/guidelines">
+<link rel="alternate" hreflang="fr" href="https://YOUR-DOMAIN.com/fr/guidelines">
+<link rel="alternate" hreflang="it" href="https://YOUR-DOMAIN.com/it/guidelines">
+<link rel="alternate" hreflang="zh" href="https://YOUR-DOMAIN.com/zh/guidelines">
+<link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.com/en/guidelines">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;800&family=IBM+Plex+Sans+Arabic:wght@400;500&family=Inter:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --plum:#0e121e; --plum-2:#161c2c; --pulse:#d6337a; --lilac:#eef1fa; --paper:#ffffff; --accent:#c4296b; --grad:linear-gradient(100deg,#5bb8e8,#9a6fe6 48%,#e45a9a);
+  --ink:#141a2b; --muted:#566079; --on-plum:#eef2ff; --line:#d3d9ec;
+  --bg:var(--lilac); --surface:var(--paper); --text:var(--ink); --soft:var(--muted);
+  --display:"Noto Kufi Arabic","Segoe UI",Tahoma,sans-serif;
+  --body:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0b0f1a; --surface:#121829; --text:#eef2ff; --soft:#a9b3cc; --line:#27304a; --accent:#ff7ab0;
+}}
+:root[data-theme="dark"]{--bg:#0b0f1a; --surface:#121829; --text:#eef2ff; --soft:#a9b3cc; --line:#27304a; --accent:#ff7ab0;}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.05rem/1.9 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pulse);outline-offset:3px}
+
+.hero{background:var(--plum);color:var(--on-plum);padding:28px 6vw 0;overflow:hidden}
+.nav{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto}
+.logo{font:800 1.6rem var(--display);display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--pulse);display:block}
+.nav a.join{font:500 .95rem var(--body);padding:8px 20px;border:1.5px solid #8f6be8;border-radius:99px;text-decoration:none}
+.nav a.join:hover{background:linear-gradient(100deg,#7a55d9,#c63a86);color:#fff}
+.hero-in{max-width:1100px;margin:0 auto;padding:7vh 0 4vh;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.phone-frame{width:min(270px,68vw);margin:0 auto;border:8px solid #1b2236;border-radius:38px;overflow:hidden;background:#0b0f1a;box-shadow:0 0 0 1.5px #3d4c8f,0 30px 90px rgba(122,85,217,.4)}
+.phone-frame img{display:block;width:100%;height:auto}
+@media (max-width:760px){.hero-in{grid-template-columns:1fr;padding-top:4vh}.hero-phone{margin-top:8px}}
+h1{font:800 clamp(3.2rem,12vw,8.5rem)/1.15 var(--display);margin:0;letter-spacing:0;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;display:inline-block}
+.lead{font-size:clamp(1.15rem,2.4vw,1.5rem);max-width:30ch;margin:18px 0 32px;color:#c9d2ea}
+.btn{display:inline-block;font:800 1.05rem var(--display);background:linear-gradient(100deg,#7a55d9,#c63a86);color:#fff;border:0;border-radius:99px;padding:14px 34px;cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.12)}
+.wave{display:block;width:calc(100% + 12vw);margin:0 -6vw;height:120px}
+.wave path{fill:none;stroke:url(#wg);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:beat 3.2s ease-out infinite}
+@keyframes beat{0%{stroke-dashoffset:1400}60%,100%{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.wave path{animation:none;stroke-dashoffset:0}}
+
+section{padding:88px 6vw}
+.wrap{max-width:1100px;margin:0 auto}
+h2{font:800 clamp(1.8rem,4.5vw,3rem)/1.4 var(--display);margin:0 0 40px;max-width:18ch}
+.feat{display:grid;gap:0}
+.row{display:grid;grid-template-columns:minmax(150px,1fr) 2fr;gap:24px;padding:30px 0;border-top:1.5px solid var(--line)}
+.row:last-child{border-bottom:1.5px solid var(--line)}
+.row h3{font:800 1.5rem var(--display);margin:0}
+.row p{margin:0;color:var(--soft);max-width:52ch}
+@media (max-width:640px){.row{grid-template-columns:1fr;gap:6px}}
+
+.join-s{background:var(--surface)}
+.join-s .wrap{display:grid;gap:12px}
+.field{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.field input{flex:1 1 240px;font:inherit;padding:14px 20px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--text)}
+#msg{min-height:1.9em;color:var(--accent);font-weight:500;margin:0}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;aspect-ratio:3/4;border:2px dashed var(--line);border-radius:18px;color:var(--soft);font-size:.95rem;background:var(--surface)}
+.ph.vid{grid-column:span 3;aspect-ratio:16/9}
+@media (max-width:640px){.shots{grid-template-columns:1fr 1fr}.ph.vid{grid-column:span 2}}
+.links{display:flex;gap:22px;align-items:center}
+.links a.join{white-space:nowrap}
+@media (max-width:640px){.links{gap:8px}.lang{padding:6px 8px}}
+.links a{text-decoration:none;font-size:.95rem}
+@media (max-width:640px){.links a:not(.join){display:none}}
+.stores{display:flex;gap:14px;flex-wrap:wrap}
+.store{display:flex;flex-direction:column;gap:2px;min-width:180px;padding:14px 22px;border:1.5px solid var(--line);border-radius:16px;font:800 1.05rem var(--display);opacity:.75}
+.store small{font:400 .85rem var(--body);color:var(--accent)}
+details{border-top:1.5px solid var(--line);padding:18px 0}
+details:last-child{border-bottom:1.5px solid var(--line)}
+summary{cursor:pointer;font:800 1.15rem var(--display)}
+details p{margin:10px 0 0;color:var(--soft);max-width:60ch}
+.flinks{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin:0 0 12px}
+.flinks a{text-decoration:none}
+.legal h3{font:800 1.3rem var(--display);margin:36px 0 8px}
+.legal p,.legal li{color:var(--soft);max-width:65ch;margin:6px 0}
+.legal ul{padding-inline-start:20px;margin:0}
+[hidden]{display:none!important}
+.founder{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-bottom:28px}
+.av{width:clamp(150px,38vw,210px);aspect-ratio:3/4;flex:none;border-radius:20px;border:2px solid var(--pulse);display:grid;place-items:center;overflow:hidden;font:800 1.8rem var(--display);color:var(--accent)}
+.av img{width:100%;height:100%;object-fit:cover}
+.founder b{font:800 1.4rem var(--display)}
+.fname{display:flex;flex-direction:column;gap:2px}
+.nm{display:flex;align-items:center;gap:6px}
+.founder small{color:var(--soft);font-size:.9rem}
+.about-grid{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.about-grid .founder{margin:0}
+.about-grid p{flex:1 1 320px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.dbox{background:var(--bg);border:1.5px solid var(--line);border-radius:18px;padding:20px}
+.dbox h3{font:800 1.15rem var(--display);margin:0 0 10px}
+.dbox ul{margin:0;padding-inline-start:18px}
+.dbox li{margin:4px 0;font-size:.95rem}
+.dbox label{display:block;margin:6px 0;font-size:.95rem}
+.dbox .btn{font-size:.9rem;padding:8px 20px}
+.dbox .field input{padding:8px 14px}
+.dashlink{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:linear-gradient(100deg,#7a55d9,#c63a86);color:#fff;font:800 .9rem var(--display);padding:10px 18px;border-radius:99px;text-decoration:none;z-index:5}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:16px;align-items:center}
+.gal figure{margin:0;grid-column:span 4}
+.gal img{display:block;width:100%;height:auto;border-radius:18px;border:1.5px solid var(--line)}
+.gal .phone{grid-column:span 2;grid-row:span 2}
+.gal .sm{grid-column:span 2}
+@media (max-width:640px){.gal{grid-template-columns:1fr}.gal figure,.gal .sm{grid-column:auto}.gal .phone{grid-row:auto;grid-column:auto;max-width:260px;margin:0 auto}}
+.mark{width:34px;height:34px;border-radius:10px;background:var(--pulse);color:#fff;display:grid;place-items:center;font:800 1.2rem var(--display)}
+.logo img{width:44px;height:44px;display:block}
+.topbar{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;padding:10px 16px;background:linear-gradient(100deg,#2b4fd0,#7a55d9 50%,#c63a86);color:#fff;font-size:.95rem}
+.topbar a{color:#fff;font-weight:500;text-underline-offset:3px}
+.topbar button{background:none;border:0;color:#fff;font-size:1.3rem;line-height:1;cursor:pointer;padding:0 4px}
+section.bandw{padding:24px 6vw}
+.band{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:40px clamp(24px,5vw,56px);border-radius:28px;color:#fff;background:linear-gradient(100deg,#2b4fd0,#7a55d9 50%,#c63a86)}
+.band.b2{background:#121a33;border:1.5px solid #3d4c8f}
+.band h2{font:800 clamp(1.4rem,3.6vw,2.1rem)/1.4 var(--display);margin:0 0 8px;max-width:24ch}
+.band p{margin:0;max-width:46ch;color:#eef0ff}
+.btn.light{background:#fff;color:#241a4d}
+.btn.light:hover{filter:none;background:#f1ecff}
+.lang{font:500 .9rem var(--body);color:var(--on-plum);background:transparent;border:1.5px solid #8f6be8;border-radius:99px;padding:6px 12px;cursor:pointer}
+.lang option{color:#141a2b;background:#fff}
+:root:lang(zh){--display:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;--body:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+:root:lang(en),:root:lang(fr),:root:lang(it){--display:"Inter","Segoe UI",system-ui,sans-serif}
+.consent{display:flex;gap:8px;align-items:flex-start;flex-wrap:wrap;font-size:.92rem;color:var(--soft)}
+.consent input{margin-top:.5em}
+.consent a{color:var(--accent)}
+footer{padding:36px 6vw;color:var(--soft);text-align:center;font-size:.95rem}
+</style></head>
+<body>
+<header class="hero" style="padding-bottom:20px"><nav class="nav"><a class="logo" href="/fr/"><img src="/assets/logo.webp" alt="Logo Nabd" width="44" height="44"><span>Nabd</span></a><div class="links"><select id="lang" class="lang" aria-label="Language"><option value="ar">العربية</option><option value="en">English</option><option value="fr" selected>Français</option><option value="it">Italiano</option><option value="zh">中文</option></select></div></nav></header>
+<section class="legal"><div class="wrap"><h2 style="max-width:none">Règles de la communauté</h2>
+<ul>
+<li>Content that is illegal or that incites violence, hatred or discrimination is prohibited.</li>
+<li>We have zero tolerance for any sexual content involving minors, and we report it to the authorities.</li>
+<li>Explicit sexual content, extreme violence and shocking imagery are prohibited.</li>
+<li>Harassment, bullying, threats and impersonation are prohibited.</li>
+<li>Fraud, misleading links, spam and deceptive requests for gifts are prohibited.</li>
+<li>Respect privacy: do not post other people’s data or photos without their permission.</li>
+<li>Do not post content whose rights belong to someone else without permission.</li>
+<li>You can report any violating content or account from inside the app or by writing to our contact email. We will review the report and act: removing the content or suspending the account.</li>
+</ul>
+<p>Support, questions et partenariats : <a href="mailto:nabdh202@gmail.com?subject=Nabd" style="color:var(--accent)">nabdh202@gmail.com</a></p></div></section>
+<footer><p class="flinks"><a href="/fr/privacy">Politique de confidentialité</a><a href="/fr/terms">Conditions d’utilisation</a><a href="/fr/guidelines">Règles de la communauté</a><a href="/fr/creators">Pour les créateurs</a><a href="/fr/delete-account">Supprimer le compte</a></p><span>© Nabd 2026. Tous droits réservés.</span></footer>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

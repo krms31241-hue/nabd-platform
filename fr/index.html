@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nabd — Partagez votre pulsation</title>
+<meta name="description" content="Nabd est une plateforme arabe de vidéos courtes, lives, défis PK, cadeaux et clubs de créateurs.">
+<meta name="theme-color" content="#0e121e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nabd — Partagez votre pulsation">
+<meta property="og:description" content="Nabd est une plateforme arabe de vidéos courtes, lives, défis PK, cadeaux et clubs de créateurs.">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:image" content="https://YOUR-DOMAIN.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://YOUR-DOMAIN.com/fr/">
+<link rel="alternate" hreflang="ar" href="https://YOUR-DOMAIN.com/">
+<link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.com/en/">
+<link rel="alternate" hreflang="fr" href="https://YOUR-DOMAIN.com/fr/">
+<link rel="alternate" hreflang="it" href="https://YOUR-DOMAIN.com/it/">
+<link rel="alternate" hreflang="zh" href="https://YOUR-DOMAIN.com/zh/">
+<link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.com/en/">
+<meta property="og:url" content="https://YOUR-DOMAIN.com/fr/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;800&family=IBM+Plex+Sans+Arabic:wght@400;500&family=Inter:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --plum:#0e121e; --plum-2:#161c2c; --pulse:#d6337a; --lilac:#eef1fa; --paper:#ffffff; --accent:#c4296b; --grad:linear-gradient(100deg,#5bb8e8,#9a6fe6 48%,#e45a9a);
+  --ink:#141a2b; --muted:#566079; --on-plum:#eef2ff; --line:#d3d9ec;
+  --bg:var(--lilac); --surface:var(--paper); --text:var(--ink); --soft:var(--muted);
+  --display:"Noto Kufi Arabic","Segoe UI",Tahoma,sans-serif;
+  --body:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0b0f1a; --surface:#121829; --text:#eef2ff; --soft:#a9b3cc; --line:#27304a; --accent:#ff7ab0;
+}}
+:root[data-theme="dark"]{--bg:#0b0f1a; --surface:#121829; --text:#eef2ff; --soft:#a9b3cc; --line:#27304a; --accent:#ff7ab0;}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.05rem/1.9 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pulse);outline-offset:3px}
+
+.hero{background:var(--plum);color:var(--on-plum);padding:28px 6vw 0;overflow:hidden}
+.nav{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto}
+.logo{font:800 1.6rem var(--display);display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--pulse);display:block}
+.nav a.join{font:500 .95rem var(--body);padding:8px 20px;border:1.5px solid #8f6be8;border-radius:99px;text-decoration:none}
+.nav a.join:hover{background:linear-gradient(100deg,#7a55d9,#c63a86);color:#fff}
+.hero-in{max-width:1100px;margin:0 auto;padding:7vh 0 4vh;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.phone-frame{width:min(270px,68vw);margin:0 auto;border:8px solid #1b2236;border-radius:38px;overflow:hidden;background:#0b0f1a;box-shadow:0 0 0 1.5px #3d4c8f,0 30px 90px rgba(122,85,217,.4)}
+.phone-frame img{display:block;width:100%;height:auto}
+@media (max-width:760px){.hero-in{grid-template-columns:1fr;padding-top:4vh}.hero-phone{margin-top:8px}}
+h1{font:800 clamp(3.2rem,12vw,8.5rem)/1.15 var(--display);margin:0;letter-spacing:0;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;display:inline-block}
+.lead{font-size:clamp(1.15rem,2.4vw,1.5rem);max-width:30ch;margin:18px 0 32px;color:#c9d2ea}
+.btn{display:inline-block;font:800 1.05rem var(--display);background:linear-gradient(100deg,#7a55d9,#c63a86);color:#fff;border:0;border-radius:99px;padding:14px 34px;cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.12)}
+.wave{display:block;width:calc(100% + 12vw);margin:0 -6vw;height:120px}
+.wave path{fill:none;stroke:url(#wg);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:beat 3.2s ease-out infinite}
+@keyframes beat{0%{stroke-dashoffset:1400}60%,100%{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.wave path{animation:none;stroke-dashoffset:0}}
+
+section{padding:88px 6vw}
+.wrap{max-width:1100px;margin:0 auto}
+h2{font:800 clamp(1.8rem,4.5vw,3rem)/1.4 var(--display);margin:0 0 40px;max-width:18ch}
+.feat{display:grid;gap:0}
+.row{display:grid;grid-template-columns:minmax(150px,1fr) 2fr;gap:24px;padding:30px 0;border-top:1.5px solid var(--line)}
+.row:last-child{border-bottom:1.5px solid var(--line)}
+.row h3{font:800 1.5rem var(--display);margin:0}
+.row p{margin:0;color:var(--soft);max-width:52ch}
+@media (max-width:640px){.row{grid-template-columns:1fr;gap:6px}}
+
+.join-s{background:var(--surface)}
+.join-s .wrap{display:grid;gap:12px}
+.field{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.field input{flex:1 1 240px;font:inherit;padding:14px 20px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--text)}
+#msg{min-height:1.9em;color:var(--accent);font-weight:500;margin:0}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;aspect-ratio:3/4;border:2px dashed var(--line);border-radius:18px;color:var(--soft);font-size:.95rem;background:var(--surface)}
+.ph.vid{grid-column:span 3;aspect-ratio:16/9}
+@media (max-width:640px){.shots{grid-template-columns:1fr 1fr}.ph.vid{grid-column:span 2}}
+.links{display:flex;gap:22px;align-items:center}
+.links a.join{white-space:nowrap}
+@media (max-width:640px){.links{gap:8px}.lang{padding:6px 8px}}
+.links a{text-decoration:none;font-size:.95rem}
+@media (max-width:640px){.links a:not(.join){display:none}}
+.stores{display:flex;gap:14px;flex-wrap:wrap}
+.store{display:flex;flex-direction:column;gap:2px;min-width:180px;padding:14px 22px;border:1.5px solid var(--line);border-radius:16px;font:800 1.05rem var(--display);opacity:.75}
+.store small{font:400 .85rem var(--body);color:var(--accent)}
+details{border-top:1.5px solid var(--line);padding:18px 0}
+details:last-child{border-bottom:1.5px solid var(--line)}
+summary{cursor:pointer;font:800 1.15rem var(--display)}
+details p{margin:10px 0 0;color:var(--soft);max-width:60ch}
+.flinks{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin:0 0 12px}
+.flinks a{text-decoration:none}
+.legal h3{font:800 1.3rem var(--display);margin:36px 0 8px}
+.legal p,.legal li{color:var(--soft);max-width:65ch;margin:6px 0}
+.legal ul{padding-inline-start:20px;margin:0}
+[hidden]{display:none!important}
+.founder{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-bottom:28px}
+.av{width:clamp(150px,38vw,210px);aspect-ratio:3/4;flex:none;border-radius:20px;border:2px solid var(--pulse);display:grid;place-items:center;overflow:hidden;font:800 1.8rem var(--display);color:var(--accent)}
+.av img{width:100%;height:100%;object-fit:cover}
+.founder b{font:800 1.4rem var(--display)}
+.fname{display:flex;flex-direction:column;gap:2px}
+.nm{display:flex;align-items:center;gap:6px}
+.founder small{color:var(--soft);font-size:.9rem}
+.about-grid{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.about-grid .founder{margin:0}
+.about-grid p{flex:1 1 320px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.dbox{background:var(--bg);border:1.5px solid var(--line);border-radius:18px;padding:20px}
+.dbox h3{font:800 1.15rem var(--display);margin:0 0 10px}
+.dbox ul{margin:0;padding-inline-start:18px}
+.dbox li{margin:4px 0;font-size:.95rem}
+.dbox label{display:block;margin:6px 0;font-size:.95rem}
+.dbox .btn{font-size:.9rem;padding:8px 20px}
+.dbox .field input{padding:8px 14px}
+.dashlink{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:linear-gradient(100deg,#7a55d9,#c63a86);color:#fff;font:800 .9rem var(--display);padding:10px 18px;border-radius:99px;text-decoration:none;z-index:5}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:16px;align-items:center}
+.gal figure{margin:0;grid-column:span 4}
+.gal img{display:block;width:100%;height:auto;border-radius:18px;border:1.5px solid var(--line)}
+.gal .phone{grid-column:span 2;grid-row:span 2}
+.gal .sm{grid-column:span 2}
+@media (max-width:640px){.gal{grid-template-columns:1fr}.gal figure,.gal .sm{grid-column:auto}.gal .phone{grid-row:auto;grid-column:auto;max-width:260px;margin:0 auto}}
+.mark{width:34px;height:34px;border-radius:10px;background:var(--pulse);color:#fff;display:grid;place-items:center;font:800 1.2rem var(--display)}
+.logo img{width:44px;height:44px;display:block}
+.topbar{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;padding:10px 16px;background:linear-gradient(100deg,#2b4fd0,#7a55d9 50%,#c63a86);color:#fff;font-size:.95rem}
+.topbar a{color:#fff;font-weight:500;text-underline-offset:3px}
+.topbar button{background:none;border:0;color:#fff;font-size:1.3rem;line-height:1;cursor:pointer;padding:0 4px}
+section.bandw{padding:24px 6vw}
+.band{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:40px clamp(24px,5vw,56px);border-radius:28px;color:#fff;background:linear-gradient(100deg,#2b4fd0,#7a55d9 50%,#c63a86)}
+.band.b2{background:#121a33;border:1.5px solid #3d4c8f}
+.band h2{font:800 clamp(1.4rem,3.6vw,2.1rem)/1.4 var(--display);margin:0 0 8px;max-width:24ch}
+.band p{margin:0;max-width:46ch;color:#eef0ff}
+.btn.light{background:#fff;color:#241a4d}
+.btn.light:hover{filter:none;background:#f1ecff}
+.lang{font:500 .9rem var(--body);color:var(--on-plum);background:transparent;border:1.5px solid #8f6be8;border-radius:99px;padding:6px 12px;cursor:pointer}
+.lang option{color:#141a2b;background:#fff}
+:root:lang(zh){--display:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;--body:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+:root:lang(en),:root:lang(fr),:root:lang(it){--display:"Inter","Segoe UI",system-ui,sans-serif}
+.consent{display:flex;gap:8px;align-items:flex-start;flex-wrap:wrap;font-size:.92rem;color:var(--soft)}
+.consent input{margin-top:.5em}
+.consent a{color:var(--accent)}
+a.store{text-decoration:none;color:var(--text);opacity:1;cursor:pointer}
+a.store:hover{border-color:#8f6be8}
+.share{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:.95rem}
+.share a,.share button{padding:6px 14px;border:1.5px solid var(--line);border-radius:99px;color:var(--text);text-decoration:none;background:none;font:inherit;cursor:pointer}
+footer{padding:36px 6vw;color:var(--soft);text-align:center;font-size:.95rem}
+</style>
+</head>
+<body>
+<div class="topbar" id="topbar" role="region" aria-label="إعلان"><span data-i18n="tb">Nabd arrive bientôt sur les stores.</span><a href="#join" data-i18n="tbl">Inscrivez-vous</a><button type="button" id="tbClose" aria-label="إغلاق الإعلان">×</button></div>
+<header class="hero">
+  <nav class="nav" aria-label="القائمة الرئيسية">
+    <a class="logo" href="#top"><img src="/assets/logo.webp" alt="Logo Nabd" width="44" height="44"><span data-i18n="brand">Nabd</span></a>
+    <div class="links"><a href="#features" data-i18n="n_f">Fonctionnalités</a><a href="#gallery" data-i18n="n_g">Galerie</a><a href="#faq" data-i18n="n_q">FAQ</a><a href="#about" data-i18n="a_h">À propos de nous</a><a href="#download" id="dlNav" data-i18n="n_dl" hidden>Télécharger</a><a class="join" href="#join" data-i18n="n_j">Rejoindre</a><select id="lang" class="lang" aria-label="Language"><option value="ar">العربية</option><option value="en">English</option><option value="fr" selected>Français</option><option value="it">Italiano</option><option value="zh">中文</option></select></div>
+  </nav>
+  <div class="hero-in" id="top"><div class="hero-txt">
+    
+    <h1 data-i18n="brand">Nabd</h1>
+    <p class="lead" data-i18n="lead">Une plateforme arabe de vidéos courtes et de lives, où le public soutient ses créateurs avec des cadeaux.</p>
+    <a class="btn" href="#join" data-i18n="cta">Soyez parmi les premiers</a></div><div class="hero-phone"><div class="phone-frame"><img src="/assets/shot-phone.webp" width="390" height="844" alt="Écran d’accueil de l’application Nabd"></div></div>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="wg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#5bb8e8"/><stop offset=".5" stop-color="#9a6fe6"/><stop offset="1" stop-color="#e45a9a"/></linearGradient></defs>
+    <path d="M0 70 H380 L410 70 L440 20 L475 105 L510 40 L535 70 H1200"/>
+  </svg>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2 id="features" data-i18n="f_h">Tout en un seul endroit</h2>
+    <div class="feat">
+      <div class="row"><h3 data-i18n="f1">Vidéos courtes</h3><p data-i18n="f1d">Parcourez « Pour vous » et « Abonnements » avec une lecture fluide et le contrôle de la vitesse, des sous-titres et du son. Aimez, répondez dans des commentaires imbriqués, enregistrez dans des collections, partagez, republiez ou faites un duo.</p></div>
+      <div class="row"><h3 data-i18n="f2">Lives et défis PK</h3><p data-i18n="f2d">Lancez votre live ou regardez vos créateurs préférés : défis PK, salons audio et sièges, chat en direct et cadeaux pendant la diffusion.</p></div>
+      <div class="row"><h3 data-i18n="f3">Explorer et stories</h3><p data-i18n="f3d">Recherchez des vidéos et des hashtags tendance, parcourez les catégories et publiez des stories éphémères pour vos abonnés.</p></div>
+      <div class="row"><h3 data-i18n="f4">Cadeaux pour les créateurs</h3><p data-i18n="f4d">Un catalogue de cadeaux gradué, des petits packs aux cadeaux royaux. Le créateur reçoit 70 % de la valeur nette du cadeau après frais de paiement et de transfert, et la plateforme 30 %.</p></div>
+      <div class="row"><h3 data-i18n="f5">Clubs et messages</h3><p data-i18n="f5d">Rejoignez des clubs de créateurs, participez à leurs sondages et restez en contact avec vos amis par messages privés.</p></div>
+      <div class="row"><h3 data-i18n="f6">Outils pour créateurs</h3><p data-i18n="f6d">Un studio de création, une bibliothèque de sons avec mention des droits d’utilisation, des campagnes de promotion pour élargir votre audience et une carte QR pour votre profil.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bandw"><div class="wrap"><div class="band"><div><h2 data-i18n="b1h">Lancez votre live et laissez vos fans vous soutenir avec des cadeaux</h2><p data-i18n="b1p">Le créateur reçoit 70 % de la valeur nette de chaque cadeau après frais. Inscrivez-vous pour faire partie des premiers créateurs sur Nabd.</p></div><a class="btn light" href="#join" data-i18n="b1b">M’inscrire</a></div></div></section>
+
+<section id="download" hidden>
+  <div class="wrap">
+    <h2 data-i18n="dl_h">Télécharger Nabd</h2>
+    <p style="margin:0 0 8px;color:var(--soft)" data-i18n="dl_p">Choisissez comment commencer.</p>
+    <div class="stores" id="storeList"></div>
+  </div>
+</section>
+
+<section class="join-s" id="steps">
+  <div class="wrap">
+    <h2 data-i18n="s_h">Commencez en une minute</h2>
+    <div class="feat">
+      <div class="row"><h3 data-i18n="s1">1. Téléchargez l’application</h3><p data-i18n="s1d">Installez Nabd sur votre téléphone dès son lancement.</p></div>
+      <div class="row"><h3 data-i18n="s2">2. Connectez-vous</h3><p data-i18n="s2d">Connectez-vous rapidement avec votre compte Google.</p></div>
+      <div class="row"><h3 data-i18n="s3">3. Explorez et suivez</h3><p data-i18n="s3d">Regardez des vidéos et des lives, suivez vos créateurs et soutenez-les avec des cadeaux.</p></div>
+      <div class="row"><h3 data-i18n="s4">4. Partagez votre pulsation</h3><p data-i18n="s4d">Créez une vidéo avec le bouton « + » ou lancez un live et rassemblez votre public.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <h2 data-i18n="g_h">Découvrez Nabd de près</h2>
+    <div class="gal">
+      <figure class="phone"><img loading="lazy" decoding="async" src="/assets/shot-phone.webp" width="390" height="844" alt="Accueil Nabd : une vidéo d’une nuit étoilée à AlUla"></figure>
+      <figure><img loading="lazy" decoding="async" src="/assets/shot-live.webp" width="1200" height="750" alt="Lives et défis PK sur Nabd"></figure>
+      <figure><img loading="lazy" decoding="async" src="/assets/shot-lion.webp" width="1200" height="750" alt="Cadeaux royaux pendant un live sur Nabd"></figure>
+      <figure class="sm"><img loading="lazy" decoding="async" src="/assets/shot-whale.webp" width="1200" height="750" alt="Cadeau baleine bleue pendant un défi PK sur Nabd"></figure>
+      <figure class="sm"><img loading="lazy" decoding="async" src="/assets/shot-crown.webp" width="1200" height="750" alt="Live de jeu avec le cadeau Couronne de la légende sur Nabd"></figure>
+      <figure class="sm"><img loading="lazy" decoding="async" src="/assets/shot-explore.webp" width="1200" height="750" alt="Page Explorer : dernières vidéos et hashtags tendance sur Nabd"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="bandw"><div class="wrap"><div class="band b2"><div><h2 data-i18n="b2h">Suivez l’actualité de Nabd</h2><p data-i18n="b2p">Toutes les nouveautés et la date de lancement sur notre page Facebook.</p></div><a class="btn" href="https://www.facebook.com/share/14yhUszorSB/" target="_blank" rel="noopener noreferrer" data-i18n="b2b">Suivez-nous sur Facebook</a></div></div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 data-i18n="q_h">Questions fréquentes</h2>
+    <details><summary data-i18n="q1">Qu’est-ce que Nabd ?</summary><p data-i18n="a1">Une plateforme arabe de vidéos courtes, de lives et de défis PK où le public interagit avec les créateurs et les soutient avec des cadeaux.</p></details>
+    <details><summary data-i18n="q2">Comment créer un compte ?</summary><p data-i18n="a2">Après avoir téléchargé l’application, connectez-vous avec votre compte Google.</p></details>
+    <details><summary data-i18n="q3">Comment lancer un live ?</summary><p data-i18n="a3">Utilisez le bouton « Démarrer un live » dans l’application.</p></details>
+    <details><summary data-i18n="q4">Qu’est-ce qu’un défi PK ?</summary><p data-i18n="a4">Un duel en direct entre deux créateurs, avec des points affichés au public en temps réel pendant le live.</p></details>
+    <details><summary data-i18n="q5">Comment fonctionnent les cadeaux et les pièces ?</summary><p data-i18n="a5">Vous rechargez un solde de pièces et l’utilisez pour offrir des cadeaux aux créateurs pendant les lives. Le créateur reçoit 70 % de la valeur nette du cadeau après frais de paiement et de transfert, et la plateforme 30 %.</p></details>
+    <details><summary data-i18n="q6">Comment contacter le support ?</summary><p data-i18n="a6">Écrivez-nous à l’adresse indiquée dans la section Contact ou via notre page Facebook.</p></details>
+    <details><summary data-i18n="q7">Comment fonctionnent les retraits ?</summary><p data-i18n="a7">Le créateur soumet une demande de retrait depuis l’application. Le solde est mis de côté pendant l’examen et restitué automatiquement si la demande est refusée. Les demandes en double ou aux montants invalides sont refusées.</p></details>
+    <details><summary data-i18n="q8">Quelles langues l’application prend-elle en charge ?</summary><p data-i18n="a8">L’arabe, l’anglais, le français et l’espagnol, avec inversion automatique du sens de l’interface pour l’arabe.</p></details>
+  </div>
+</section>
+
+<section class="join-s" id="join">
+  <div class="wrap">
+    <h2 data-i18n="j_h">Soyez parmi les premiers à vibrer</h2>
+    <p style="margin:0;color:var(--soft)" data-i18n="j_p">Laissez votre e-mail et nous vous préviendrons de l’ouverture de Nabd.</p>
+    <div class="field">
+      <input id="email" type="email" inputmode="email" autocomplete="email" placeholder="Votre e-mail" data-i18n-ph="j_ph" aria-label="Votre e-mail">
+      <button class="btn" id="go" type="button" data-i18n="j_b">Je m’inscris</button>
+    </div>
+    <label class="consent"><input type="checkbox" id="consent"> <span data-i18n="j_c">J’accepte d’être contacté au sujet du lancement de Nabd —</span> <a href="/fr/privacy" data-i18n="fl_p">Politique de confidentialité</a></label>
+    <input type="text" id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);opacity:0;pointer-events:none">
+    <p id="msg" role="status"></p>
+    <div class="share" id="share" hidden><span data-i18n="sh_t">Partagez Nabd avec vos amis :</span> <a id="shWa" target="_blank" rel="noopener noreferrer">WhatsApp</a> <a id="shFb" target="_blank" rel="noopener noreferrer">Facebook</a> <a id="shX" target="_blank" rel="noopener noreferrer">X</a> <button type="button" id="shCp" data-i18n="sh_cp">Copier le lien</button></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2 data-i18n="a_h">À propos de nous</h2>
+    <div class="about-grid"><div class="founder" id="founder"><div class="av"><img src="/assets/founder.webp" width="360" height="480" alt="Karam Mahmoud"></div><div class="fname"><span class="nm"><b dir="ltr">Karam Mahmoud</b><svg width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="علامة توثيق"><circle cx="12" cy="12" r="11" fill="#1d9bf0"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><small data-i18n="role">Fondateur de Nabd</small></div></div><p style="max-width:60ch;margin:0" data-i18n="a_p">Nabd est une plateforme arabe qui réunit vidéos courtes et lives au même endroit et offre au public un moyen direct de soutenir ses créateurs. Nous l’avons conçue pour être plus proche, plus légère et plus authentique, et nous l’améliorons chaque jour.</p></div>
+  </div>
+</section>
+
+<section class="join-s" id="contact">
+  <div class="wrap">
+    <h2 data-i18n="c_h">Contactez-nous</h2>
+    <p style="margin:0"><span data-i18n="c_p">Support, questions et partenariats : </span><span id="mail">سيُضاف البريد قريبا</span></p>
+    <p style="margin:0"><span data-i18n="c_fb">Suivez-nous sur Facebook : </span><a href="https://www.facebook.com/share/14yhUszorSB/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:500" data-i18n="c_fbl">Nabd sur Facebook</a></p>
+  </div>
+</section>
+
+
+
+
+<footer><p class="flinks"><a href="/fr/privacy" data-i18n="fl_p">Politique de confidentialité</a><a href="/fr/terms" data-i18n="fl_t">Conditions d’utilisation</a><a href="/fr/guidelines" data-i18n="fl_g">Règles de la communauté</a><a href="/fr/creators" data-i18n="fl_cr">Pour les créateurs</a><a href="/fr/delete-account" data-i18n="fl_d">Supprimer le compte</a><a href="#contact" data-i18n="c_h">Contactez-nous</a><a href="https://www.facebook.com/share/14yhUszorSB/" target="_blank" rel="noopener noreferrer" data-i18n="fl_f">Facebook</a></p><span data-i18n="copy">© Nabd 2026. Tous droits réservés.</span></footer>
+
+<script type="application/json" id="msgs">{"ar": {"m_bad": "أدخل بريدا إلكترونيا صحيحا.", "m_ok": "تم التسجيل. سنراسلك قريبا.", "m_fail": "تعذر التسجيل، حاول لاحقا.", "m_mail": "سيفتح بريدك لإرسال الطلب.", "m_off": "التسجيل غير مفعّل بعد.", "m_consent": "يرجى الموافقة للمتابعة.", "m_rate": "محاولات كثيرة. حاول بعد دقيقة.", "sh_done": "تم نسخ الرابط", "sh_msg": "انضم إليّ على نبض، منصة عربية للمقاطع القصيرة والبث المباشر.", "tb_live": "نبض متاح الآن.", "tbl_live": "حمّل الآن"}, "en": {"m_bad": "Enter a valid email address.", "m_ok": "You’re registered. We’ll email you soon.", "m_fail": "Registration failed. Please try again later.", "m_mail": "Your email app will open to send the request.", "m_off": "Registration isn’t enabled yet.", "m_consent": "Please tick the consent box to continue.", "m_rate": "Too many attempts. Please try again in a minute.", "sh_done": "Link copied", "sh_msg": "Join me on Nabd, an Arabic platform for short videos and live streaming.", "tb_live": "Nabd is now available.", "tbl_live": "Download now"}, "fr": {"m_bad": "Saisissez une adresse e-mail valide.", "m_ok": "Inscription enregistrée. Nous vous écrirons bientôt.", "m_fail": "L’inscription a échoué. Réessayez plus tard.", "m_mail": "Votre application e-mail va s’ouvrir pour envoyer la demande.", "m_off": "L’inscription n’est pas encore activée.", "m_consent": "Veuillez cocher la case de consentement pour continuer.", "m_rate": "Trop de tentatives. Réessayez dans une minute.", "sh_done": "Lien copié", "sh_msg": "Rejoignez-moi sur Nabd, une plateforme arabe de vidéos courtes et de lives.", "tb_live": "Nabd est maintenant disponible.", "tbl_live": "Télécharger"}, "it": {"m_bad": "Inserisci un indirizzo email valido.", "m_ok": "Registrazione completata. Ti scriveremo presto.", "m_fail": "Registrazione non riuscita. Riprova più tardi.", "m_mail": "Si aprirà la tua app di posta per inviare la richiesta.", "m_off": "La registrazione non è ancora attiva.", "m_consent": "Seleziona la casella di consenso per continuare.", "m_rate": "Troppi tentativi. Riprova tra un minuto.", "sh_done": "Link copiato", "sh_msg": "Unisciti a me su Nabd, una piattaforma araba di video brevi e dirette.", "tb_live": "Nabd è ora disponibile.", "tbl_live": "Scarica ora"}, "zh": {"m_bad": "请输入有效的邮箱地址。", "m_ok": "登记成功，我们会尽快联系你。", "m_fail": "登记失败，请稍后再试。", "m_mail": "将打开邮件应用以发送请求。", "m_off": "登记功能尚未开启。", "m_consent": "请勾选同意选项后继续。", "m_rate": "尝试次数过多，请一分钟后再试。", "sh_done": "链接已复制", "sh_msg": "和我一起加入 Nabd，一个阿拉伯语短视频与直播平台。", "tb_live": "Nabd 现已上线。", "tbl_live": "立即下载"}}</script>
+<script src="/assets/app.js" defer></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
